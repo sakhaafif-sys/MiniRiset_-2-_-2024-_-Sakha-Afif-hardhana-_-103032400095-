@@ -1,0 +1,1 @@
+# MiniRiset_-2-_-2024-_-Sakha-Afif-hardhana-_-103032400095-
